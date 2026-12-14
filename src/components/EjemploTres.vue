@@ -17,10 +17,9 @@ const { continens } = useP5((p: p5) => {
 
   p.draw = () => {
 
-    if (purgare.value) {
-        p.background(255)
+    if (purgare.value === true )
+        {p.background(255)}
         purgare.value = false
-    }
   }
 
 
