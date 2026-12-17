@@ -34,6 +34,9 @@ const { continens } = useP5((p: p5) => {
   p.mouseDragged = () => {
     if (p.mouseX < 0 || p.mouseX > p.width || p.mouseY < 0 || p.mouseY > p.height) return;
 
+    p.stroke(colorElectus.value)
+    p.strokeWeight(stili.value)
+    p.line(p.mouseX, p.mouseY, p.pmouseX, p.pmouseY)
   }
 
 });
